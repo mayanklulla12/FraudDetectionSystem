@@ -72,7 +72,7 @@ fraudDetectionSystem/
 
 1. Clone this repository:  
    ```bash
-   git clone https://github.com/your-username/fraudDetectionSystem.git
+   git clone https://github.com/mayanklulla12/fraudDetectionSystem.git
    cd fraudDetectionSystem
    ```
 
@@ -90,22 +90,21 @@ fraudDetectionSystem/
 
 ---
 
-## 🚀 Steps to Run the Project  
-
-### 1️⃣ Load Dataset into Database  
-```bash
+ 🚀 Steps to Run the Project  
+ 1️⃣ Load Dataset into Database  
+``bash
 python 01_ingest.py
 ```
 - Loads `creditcard.csv` into PostgreSQL table `transactions`.  
 
-### 2️⃣ Preprocess Data  
+2️⃣ Preprocess Data  
 ```bash
 python 02_preprocess.py
 ```
 - Cleans dataset  
 - Creates new table `transactions_processed`.  
 
-### 3️⃣ Train Models  
+3️⃣ Train Models  
 ```bash
 python 03_train_model.py
 ```
